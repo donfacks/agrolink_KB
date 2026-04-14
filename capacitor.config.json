@@ -1,0 +1,20 @@
+{
+  "appId": "com.thenewtech.agrolink",
+  "appName": "AgroLink Ouest",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#1a5c2a",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#1a5c2a"
+    }
+  }
+}
